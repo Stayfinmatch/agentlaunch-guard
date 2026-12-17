@@ -1,0 +1,9 @@
+{
+  "name": "agentlaunch-guard",
+  "version": "0.1.0",
+  "description": "Pre-trade BSC security & FETAgentVerseDeployer provenance guard for Fetch.ai Agent Launch",
+  "type": "module",
+  "main": "index.mjs",
+  "license": "MIT",
+  "author": "Stefan Kachevskii (SK Data Labs)"
+}
